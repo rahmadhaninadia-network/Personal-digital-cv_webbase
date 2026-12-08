@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahmadhani Nadia Novansa — Telecom Engineering &amp; Broadcaster</title>
+  <meta name="description"
+    content="CV digital Rahmadhani Nadia Novansa (Rahma): mahasiswa D4 Teknik Telekomunikasi Polines, penyiar radio dan MC, menuju IT Project Manager." />
+  <meta property="og:title" content="Rahmadhani Nadia Novansa — Telecom Engineering &amp; Broadcaster" />
+  <meta property="og:description"
+    content="Web CV Rahmadhani Nadia Novansa — Mahasiswa Teknik Telekomunikasi Polines, Penyiar Radio, MC, dan calon IT Project Manager." />
+  <meta name="theme-color" content="#F4EFE6" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231A1714'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23D7362B'/%3E%3Cpath d='M18 18a20 20 0 0 0 0 28M46 18a20 20 0 0 1 0 28' stroke='%23F4EFE6' stroke-width='4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Scroll Progress Bar & Custom Cursor -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Interactive Optical-Illusion Network Canvas & Portal -->
+  <canvas class="illusion-canvas" id="illusionCanvas" aria-hidden="true"></canvas>
+  <div class="optical-portal" aria-hidden="true">
+    <span class="portal-ring r1"></span>
+    <span class="portal-ring r2"></span>
+    <span class="portal-ring r3"></span>
+    <span class="portal-ring r4"></span>
+  </div>
+
+  <!-- Geometric Parallax Background (Dot-to-Dot & Signal Motifs) -->
+  <div class="geo-bg" aria-hidden="true">
+    <span class="geo geo-ring" data-speed="0.12"></span>
+    <span class="geo geo-dot" data-speed="-0.18"></span>
+    <span class="geo geo-cross" data-speed="0.09">+</span>
+    <span class="geo geo-arc" data-speed="-0.14"></span>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" />
+        <circle cx="12" cy="9.5" r="2.5" />
+      </symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24">
+        <path d="M2 9l10-5 10 5-10 5L2 9Z" />
+        <path d="M6 11v5c3 2 9 2 12 0v-5" />
+      </symbol>
+      <symbol id="i-mic" viewBox="0 0 24 24">
+        <rect x="9" y="3" width="6" height="11" rx="3" />
+        <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
+      </symbol>
+      <symbol id="i-net" viewBox="0 0 24 24">
+        <circle cx="12" cy="5" r="2" />
+        <circle cx="5" cy="19" r="2" />
+        <circle cx="19" cy="19" r="2" />
+        <path d="M12 7v5M12 12l-6 5.5M12 12l6 5.5" />
+      </symbol>
+      <symbol id="i-route" viewBox="0 0 24 24">
+        <path d="M4 7h11l-3-3M20 17H9l3 3" />
+      </symbol>
+      <symbol id="i-signal" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="1.5" />
+        <path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8" />
+      </symbol>
+      <symbol id="i-code" viewBox="0 0 24 24">
+        <path d="M8 7l-5 5 5 5M16 7l5 5-5 5" />
+      </symbol>
+      <symbol id="i-radio" viewBox="0 0 24 24">
+        <rect x="3" y="8" width="18" height="12" rx="2" />
+        <path d="M7 8l9-4" />
+        <circle cx="15.5" cy="14" r="2.5" />
+        <path d="M6.5 12.5h4M6.5 15.5h4" />
+      </symbol>
+      <symbol id="i-tool" viewBox="0 0 24 24">
+        <path d="M14.5 6.5a4 4 0 0 0-5.3 5.3L4 17l3 3 5.2-5.2a4 4 0 0 0 5.3-5.3l-2.4 2.4-2.6-.4-.4-2.6 2.4-2.4Z" />
+      </symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24">
+        <path d="M4 20V4M4 20h16" />
+        <path d="M8 16l4-5 3 3 5-7" />
+      </symbol>
+      <symbol id="i-film" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="M3 9h18M3 15h18M8 5v4M16 5v4M8 15v4M16 15v4" />
+      </symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="16" rx="2" />
+        <path d="M3 10h18M8 3v4M16 3v4" />
+      </symbol>
+      <symbol id="i-people" viewBox="0 0 24 24">
+        <circle cx="9" cy="8" r="3" />
+        <path d="M3 20a6 6 0 0 1 12 0" />
+        <circle cx="17" cy="9" r="2.5" />
+        <path d="M16 14.2A5 5 0 0 1 21 19" />
+      </symbol>
+      <symbol id="i-award" viewBox="0 0 24 24">
+        <circle cx="12" cy="9" r="6" />
+        <path d="M8.5 14 7 22l5-3 5 3-1.5-8" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M7 17 17 7M8 7h9v9" />
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24">
+        <path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z" />
+      </symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="3" />
+        <path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#profile" class="brand">
+        <span class="onair-dot" aria-hidden="true"></span>
+        RAHMA<span class="brand-fm">.FM</span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">Tentang</a></li>
+        <li><a href="#education" class="nav-link">Pendidikan</a></li>
+        <li><a href="#skills" class="nav-link">Skill</a></li>
+        <li><a href="#experience" class="nav-link">Pengalaman</a></li>
+        <li><a href="#projects" class="nav-link">Proyek</a></li>
+        <li><a href="#certificates" class="nav-link">Sertifikat</a></li>
+        <li><a href="#contact" class="nav-link">Kontak</a></li>
+      </ul>
+
+      <div class="nav-tools">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Ganti mode terang/gelap">
+          <svg class="ico ico-sun">
+            <use href="#i-sun" />
+          </svg>
+          <svg class="ico ico-moon">
+            <use href="#i-moon" />
+          </svg>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu"
+          aria-label="Buka menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 01 PROFILE -->
+    <section id="profile" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="live-tag">ON AIR</span> Teknik Telekomunikasi · Polines</p>
+
+          <h1 class="hero-title reveal">
+            Rahmadhani<br />Nadia <em>Novansa</em>
+          </h1>
+
+          <p class="hero-lede reveal">
+            Mahasiswa semester 7 D4 Teknik Telekomunikasi Politeknik Negeri Semarang dengan minat pada <strong>jaringan
+              komputer, broadcast, IoT, dan pengembangan web</strong>, serta berpengalaman sebagai MC dan penyiar radio
+            menuju karier <strong>IT Project Manager</strong>.
+          </p>
+
+          <ul class="hero-meta reveal">
+            <li><svg class="ico">
+                <use href="#i-pin" />
+              </svg> Semarang, Jawa Tengah</li>
+            <li><svg class="ico">
+                <use href="#i-cap" />
+              </svg> Politeknik Negeri Semarang</li>
+            <li><svg class="ico">
+                <use href="#i-award" />
+              </svg> Juara 3 Lomba Siar Nasional</li>
+          </ul>
+
+          <div class="hero-actions reveal">
+            <a href="#contact" class="btn btn-primary">Ajak kolaborasi <svg class="ico">
+                <use href="#i-arrow" />
+              </svg></a>
+            <a href="#about" class="btn btn-ghost">Lihat roadmap 2031</a>
+          </div>
+        </div>
+
+        <!-- Radio tuner -->
+        <div class="tuner reveal" id="tuner">
+          <div class="tuner-top">
+            <figure class="portrait" id="portraitFigure">
+              <div class="portrait-avatar" aria-hidden="true">
+                <svg viewBox="0 0 120 150" class="avatar-svg">
+                  <!-- Hijab & Blazer -->
+                  <path d="M18 148 C18 106, 36 96, 60 96 C84 96, 102 106, 102 148 Z" fill="#1A1714" />
+                  <path d="M46 98 L60 126 L74 98 Z" fill="#F4EFE6" />
+                  <path
+                    d="M28 62 C27 30, 42 18, 60 18 C78 18, 93 30, 92 62 C93 90, 88 108, 74 112 C64 114, 56 114, 46 112 C32 108, 27 90, 28 62 Z"
+                    fill="#D7362B" />
+                  <!-- Face -->
+                  <ellipse cx="60" cy="60" rx="21" ry="24" fill="#F4C7A5" />
+                  <path d="M38 54 C40 34, 49 27, 60 27 C71 27, 80 34, 82 54 C76 42, 68 38, 60 38 C52 38, 44 42, 38 54 Z"
+                    fill="#B4281F" />
+                  <!-- Eyes (blinking) -->
+                  <g class="avatar-eyes">
+                    <circle cx="51" cy="58" r="2.6" fill="#1A1714" />
+                    <circle cx="69" cy="58" r="2.6" fill="#1A1714" />
+                  </g>
+                  <!-- Mouth (idle vs talking) -->
+                  <path class="avatar-mouth-idle" d="M53 71 Q60 77 67 71" fill="none" stroke="#8C1D16"
+                    stroke-width="2.2" stroke-linecap="round" />
+                  <ellipse class="avatar-mouth-talk" cx="60" cy="72" rx="5.5" ry="4" fill="#8C1D16" />
+                  <!-- Broadcast Mic -->
+                  <rect x="82" y="88" width="6" height="22" rx="3" fill="#1A1714" transform="rotate(-18 85 99)" />
+                  <circle cx="80" cy="84" r="6.5" fill="#D7362B" stroke="#1A1714" stroke-width="2" />
+                </svg>
+              </div>
+            </figure>
+            <div class="tuner-status">
+              <span class="mono small">STUDIO 01 · <span id="tunerStation">INTRO</span></span>
+              <span class="tuner-freq"><span id="tunerFreq">88.1</span><small>MHz</small></span>
+              <span class="mono small">Putar dial untuk ganti topik</span>
+            </div>
+          </div>
+
+          <canvas class="wave" id="wave" aria-hidden="true"></canvas>
+
+          <p class="tuner-text" id="tunerText" aria-live="polite">Hai, aku Rahma.</p>
+
+          <div class="dial">
+            <div class="dial-scale" aria-hidden="true">
+              <span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span>
+            </div>
+            <input type="range" id="dial" min="0" max="3" step="1" value="0"
+              aria-label="Putar frekuensi untuk ganti topik" />
+          </div>
+
+          <div class="stations" role="group" aria-label="Pilih topik">
+            <button type="button" class="station active" data-station="0">Intro</button>
+            <button type="button" class="station" data-station="1">Jaringan</button>
+            <button type="button" class="station" data-station="2">Siaran</button>
+            <button type="button" class="station" data-station="3">2031</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE BAND -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <span>ON AIR • TELECOM ENGINEERING</span>
+        <span>PUBLIC SPEAKING &amp; MC</span>
+        <span>CCNA ROUTING &amp; SWITCHING</span>
+        <span>BNSP RF ENGINEER</span>
+        <span>PLBS FM BROADCASTER</span>
+        <span>IT PROJECT MANAGER 2031</span>
+        <span>ON AIR • TELECOM ENGINEERING</span>
+        <span>PUBLIC SPEAKING &amp; MC</span>
+        <span>CCNA ROUTING &amp; SWITCHING</span>
+        <span>BNSP RF ENGINEER</span>
+        <span>PLBS FM BROADCASTER</span>
+        <span>IT PROJECT MANAGER 2031</span>
+      </div>
+    </div>
+
+    <!-- 02 ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker">02 / Tentang</span>
+          <h2>Ekstrovert, tapi kerjanya <em>terstruktur</em>.</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p class="lead">
+              Aku mahasiswa semester 7 D4 Teknik Telekomunikasi di Politeknik Negeri Semarang, berangkat dari SMK
+              jurusan Rekayasa Perangkat Lunak. Gampang akrab, cepat beradaptasi, dan paling semangat kalau kerja bareng
+              banyak orang.
+            </p>
+            <p>
+              Di luar router dan baris kode, aku jadi MC, penyiar radio, dan relawan di Rotaract. Waktu luangnya buat
+              nyanyi, olahraga, naik gunung (Merbabu lewat Selo Gancik masih jadi favorit), dan ngedit video.
+            </p>
+            <ul class="tags">
+              <li>Public speaking</li>
+              <li>Rotaract &amp; kegiatan sosial</li>
+              <li>Hiking</li>
+              <li>Videografi</li>
+              <li>Menyanyi</li>
+            </ul>
+
+            <div class="stats-row reveal">
+              <div class="stat-box">
+                <strong class="stat-num" data-count="2" data-suffix="+">0</strong>
+                <span class="mono small">Tahun Siaran</span>
+              </div>
+              <div class="stat-box">
+                <strong class="stat-num" data-count="4" data-suffix="">0</strong>
+                <span class="mono small">Sertifikasi &amp; Award</span>
+              </div>
+              <div class="stat-box">
+                <strong class="stat-num" data-count="2031" data-suffix="">0</strong>
+                <span class="mono small">Target IT PM</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="roadmap reveal">
+            <div class="roadmap-head">
+              <h3>Roadmap karier</h3>
+              <p>Dari telekomunikasi dan broadcast menuju IT Project Manager.</p>
+            </div>
+
+            <div class="roadmap-track" role="tablist" aria-label="Roadmap karier 2027 sampai 2031">
+              <span class="roadmap-line" aria-hidden="true"><span id="roadmapProgress"></span></span>
+              <button type="button" class="year active" role="tab" aria-selected="true" data-year="2027">2027</button>
+              <button type="button" class="year" role="tab" aria-selected="false" data-year="2028">2028</button>
+              <button type="button" class="year" role="tab" aria-selected="false" data-year="2029">2029</button>
+              <button type="button" class="year" role="tab" aria-selected="false" data-year="2030">2030</button>
+              <button type="button" class="year" role="tab" aria-selected="false" data-year="2031">2031</button>
+            </div>
+
+            <div class="roadmap-panel" id="roadmapPanel" role="tabpanel">
+              <span class="mono small" id="roadmapStep">LANGKAH 1 DARI 5</span>
+              <h4 id="roadmapTitle">Project Staff (Telecom / Network / IT)</h4>
+              <p id="roadmapDesc">Lulus D4 Teknik Telekomunikasi dan langsung masuk sebagai Project Staff, belajar
+                eksekusi proyek infrastruktur jaringan dan IT dari lapangan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 EDUCATION -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker">03 / Pendidikan</span>
+          <h2>Jejak akademik</h2>
+        </header>
+
+        <div class="edu-list">
+          <article class="edu reveal">
+            <span class="edu-year mono">2023 — 2027</span>
+            <div>
+              <h3>Politeknik Negeri Semarang</h3>
+              <p class="edu-major">D4 Teknik Telekomunikasi · Jurusan Teknik Elektro</p>
+              <p>Jaringan komputer, routing dan switching, VLAN, teknologi RF, dan dasar IoT. Sambil kuliah, aktif di
+                radio kampus PLBS FM.</p>
+            </div>
+          </article>
+          <article class="edu reveal">
+            <span class="edu-year mono">2020 — 2023</span>
+            <div>
+              <h3>SMK Negeri 8 Semarang</h3>
+              <p class="edu-major">Rekayasa Perangkat Lunak</p>
+              <p>Dasar pemrograman web dan desain antarmuka, ditutup dengan PKL membangun aplikasi web di instansi
+                pemerintah.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker">04 / Skill</span>
+          <h2>Teknis, tools, dan cara berkomunikasi</h2>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filter skill">
+          <button type="button" class="chip active" data-skill-filter="all">Semua</button>
+          <button type="button" class="chip" data-skill-filter="tech">Teknis</button>
+          <button type="button" class="chip" data-skill-filter="software">Tools</button>
+          <button type="button" class="chip" data-skill-filter="soft">Soft skill</button>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill reveal" data-category="tech"><svg class="ico">
+              <use href="#i-net" />
+            </svg>
+            <h3>Jaringan komputer</h3>
+            <p>Topologi, pengalamatan IP, dan monitoring trafik.</p>
+          </div>
+          <div class="skill reveal" data-category="tech"><svg class="ico">
+              <use href="#i-route" />
+            </svg>
+            <h3>Routing, switching, VLAN</h3>
+            <p>Konfigurasi dasar router dan switch, segmentasi jaringan.</p>
+          </div>
+          <div class="skill reveal" data-category="tech"><svg class="ico">
+              <use href="#i-signal" />
+            </svg>
+            <h3>RF &amp; dasar IoT</h3>
+            <p>Tersertifikasi BNSP RF Engineer, paham dasar Internet of Things.</p>
+          </div>
+          <div class="skill reveal" data-category="tech"><svg class="ico">
+              <use href="#i-code" />
+            </svg>
+            <h3>Web dasar</h3>
+            <p>HTML, CSS, JavaScript, dan layout yang responsif.</p>
+          </div>
+          <div class="skill reveal" data-category="tech"><svg class="ico">
+              <use href="#i-radio" />
+            </svg>
+            <h3>Broadcasting</h3>
+            <p>Olah vokal, menulis naskah siaran, mengatur alur program on-air.</p>
+          </div>
+          <div class="skill reveal" data-category="software"><svg class="ico">
+              <use href="#i-tool" />
+            </svg>
+            <h3>Tools jaringan</h3>
+            <p>Cisco Packet Tracer, WinBox, MRTG, Colasoft Ping Tool, Ubuntu.</p>
+          </div>
+          <div class="skill reveal" data-category="software"><svg class="ico">
+              <use href="#i-chart" />
+            </svg>
+            <h3>Dev &amp; data</h3>
+            <p>VS Code, Anaconda / Jupyter Notebook, Microsoft Office.</p>
+          </div>
+          <div class="skill reveal" data-category="software"><svg class="ico">
+              <use href="#i-film" />
+            </svg>
+            <h3>Media kreatif</h3>
+            <p>Canva dan CapCut untuk poster acara dan video.</p>
+          </div>
+          <div class="skill reveal" data-category="soft"><svg class="ico">
+              <use href="#i-mic" />
+            </svg>
+            <h3>Public speaking &amp; MC</h3>
+            <p>Nyaman memandu acara formal maupun santai.</p>
+          </div>
+          <div class="skill reveal" data-category="soft"><svg class="ico">
+              <use href="#i-calendar" />
+            </svg>
+            <h3>Koordinasi acara</h3>
+            <p>Menyusun rundown dan menggerakkan tim lintas divisi.</p>
+          </div>
+          <div class="skill reveal" data-category="soft"><svg class="ico">
+              <use href="#i-people" />
+            </svg>
+            <h3>Kerja tim</h3>
+            <p>Komunikasi jelas, atur waktu, cepat menyesuaikan diri.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 EXPERIENCE -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker">05 / Pengalaman</span>
+          <h2>Kerja, magang, dan organisasi</h2>
+        </header>
+
+        <ol class="timeline" id="experienceTimeline">
+          <span class="timeline-progress" id="timelineProgress" aria-hidden="true"></span>
+          <li class="tl reveal">
+            <span class="tl-date mono">Feb — Jun 2026</span>
+            <div class="tl-body">
+              <h3>Diskominfo Kota Salatiga</h3>
+              <p class="tl-role">Network Monitoring · Magang</p>
+              <p>Memantau performa dan stabilitas jaringan layanan publik dengan MRTG, WinBox, dan Colasoft Ping Tool.
+              </p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <span class="tl-date mono">Mar 2024 — sekarang</span>
+            <div class="tl-body">
+              <h3>Rotaract</h3>
+              <p class="tl-role">Anggota aktif</p>
+              <p>Ikut kegiatan kemanusiaan, aksi sosial, dan pengabdian masyarakat bersama relawan muda.</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <span class="tl-date mono">Okt 2023 — Mar 2025</span>
+            <div class="tl-body">
+              <h3>PLBS FM, Radio Kampus Polines</h3>
+              <p class="tl-role">Penyiar &amp; staf event organizer</p>
+              <p>Membawakan program siaran interaktif, merancang acara kampus, dan mengoordinasikan kebutuhan teknis di
+                lapangan.</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <span class="tl-date mono">Jan — Apr 2022</span>
+            <div class="tl-body">
+              <h3>BPTIKDIKBUD Jawa Tengah</h3>
+              <p class="tl-role">Web Developer · PKL</p>
+              <p>Membangun aplikasi web absensi pengunjung lobby untuk menggantikan buku tamu manual.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 06 PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker">06 / Proyek</span>
+          <h2>Karya pilihan</h2>
+        </header>
+
+        <div class="projects">
+          <article class="project reveal tilt-card" tabindex="0" role="button" data-project="0">
+            <span class="project-no mono">01</span>
+            <span class="project-cat mono">Web development</span>
+            <h3>Aplikasi absensi pengunjung lobby</h3>
+            <p>Dibuat saat PKL di BPTIKDIKBUD Jawa Tengah. Data tamu tercatat digital dan mudah direkap.</p>
+            <ul class="stack">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <span class="project-open mono small">Lihat detail ↗</span>
+          </article>
+          <article class="project reveal tilt-card" tabindex="0" role="button" data-project="1">
+            <span class="project-no mono">02</span>
+            <span class="project-cat mono">Network operations</span>
+            <h3>Monitoring trafik &amp; stabilitas jaringan</h3>
+            <p>Memantau bandwidth, latensi, dan status perangkat jaringan Diskominfo Salatiga secara berkala.</p>
+            <ul class="stack">
+              <li>MRTG</li>
+              <li>WinBox</li>
+              <li>Colasoft</li>
+            </ul>
+            <span class="project-open mono small">Lihat detail ↗</span>
+          </article>
+          <article class="project reveal tilt-card" tabindex="0" role="button" data-project="2">
+            <span class="project-no mono">03</span>
+            <span class="project-cat mono">Broadcast &amp; event</span>
+            <h3>Program siaran &amp; produksi acara PLBS FM</h3>
+            <p>Produksi konten siaran, interaksi dengan pendengar, dan koordinasi event mahasiswa Polines.</p>
+            <ul class="stack">
+              <li>Siaran</li>
+              <li>MC</li>
+              <li>Event</li>
+            </ul>
+            <span class="project-open mono small">Lihat detail ↗</span>
+          </article>
+          <article class="project reveal tilt-card" tabindex="0" role="button" data-project="3">
+            <span class="project-no mono">04</span>
+            <span class="project-cat mono">Creative media</span>
+            <h3>Videografi &amp; editing konten</h3>
+            <p>Video dokumentasi kegiatan sosial dan organisasi, disusun dengan alur cerita yang enak diikuti.</p>
+            <ul class="stack">
+              <li>CapCut</li>
+              <li>Canva</li>
+              <li>Storytelling</li>
+            </ul>
+            <span class="project-open mono small">Lihat detail ↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 CERTIFICATES -->
+    <section id="certificates" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker">07 / Sertifikat &amp; prestasi</span>
+          <h2>Yang sudah diuji</h2>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filter sertifikat">
+          <button type="button" class="chip active" data-cert-filter="all">Semua</button>
+          <button type="button" class="chip" data-cert-filter="network">Jaringan &amp; RF</button>
+          <button type="button" class="chip" data-cert-filter="broadcast">Siaran</button>
+        </div>
+
+        <div class="certs">
+          <article class="cert cert-feature reveal" data-cert-cat="broadcast">
+            <svg class="ico">
+              <use href="#i-award" />
+            </svg>
+            <span class="cert-date mono">Mei 2024</span>
+            <h3>Juara 3 Lomba Siar Tingkat Nasional</h3>
+            <p>Dinilai dari kualitas vokal, artikulasi, dan cara membawakan siaran.</p>
+          </article>
+          <article class="cert reveal" data-cert-cat="network">
+            <span class="cert-date mono">Sep 2025</span>
+            <h3>BNSP — RF Engineer</h3>
+            <p>Sertifikasi kompetensi nasional bidang Radio Frequency Engineering.</p>
+          </article>
+          <article class="cert reveal" data-cert-cat="network">
+            <span class="cert-date mono">Jun 2025</span>
+            <h3>CCNA: Switching, Routing, and Wireless Essentials</h3>
+            <p>Cisco Networking Academy.</p>
+          </article>
+          <article class="cert reveal" data-cert-cat="network">
+            <span class="cert-date mono">Des 2024</span>
+            <h3>CCNA: Introduction to Networks</h3>
+            <p>Cisco Networking Academy.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 CONTACT -->
+    <section id="contact" class="section">
+      <div class="container contact">
+        <div class="contact-copy reveal">
+          <span class="kicker">08 / Kontak</span>
+          <h2>Ada acara, proyek, atau sekadar mau <em>ngobrol</em>?</h2>
+          <p>Terbuka untuk magang, proyek jaringan dan IT, jadi MC atau moderator, juga kolaborasi kreatif.</p>
+          <a class="linkedin" href="https://www.linkedin.com/in/rahmadhani-nadia-novansa" target="_blank"
+            rel="noopener noreferrer">
+            <svg class="ico">
+              <use href="#i-linkedin" />
+            </svg>
+            <span>
+              <strong>LinkedIn</strong>
+              <span class="mono small">in/rahmadhani-nadia-novansa</span>
+            </span>
+            <svg class="ico arrow">
+              <use href="#i-arrow" />
+            </svg>
+          </a>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <label>Nama
+            <input type="text" id="senderName" autocomplete="name" placeholder="Nama kamu" required />
+          </label>
+          <label>Keperluan
+            <select id="senderTopic">
+              <option>Kolaborasi proyek IT / jaringan</option>
+              <option>Undangan MC / moderator</option>
+              <option>Sekadar kenalan</option>
+            </select>
+          </label>
+          <label>Pesan
+            <textarea id="senderMessage" rows="4" placeholder="Ceritakan singkat..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Salin pesan &amp; buka LinkedIn <svg class="ico">
+              <use href="#i-arrow" />
+            </svg></button>
+          <p class="form-note" id="formFeedback" role="status" aria-live="polite">Pesanmu akan disalin, tinggal tempel
+            di chat LinkedIn.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Rahmadhani Nadia Novansa</p>
+      <p class="mono small">Dibuat dengan HTML, CSS &amp; JavaScript · <a href="#top">kembali ke atas</a></p>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Tutup detail proyek">✕</button>
+      <span class="kicker" id="modalCat">PROYEK</span>
+      <h3 id="modalTitle">Judul Proyek</h3>
+      <p class="modal-role mono small" id="modalRole">Peran &amp; Lokasi</p>
+      <p id="modalDesc"></p>
+      <ul class="stack" id="modalStack"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
